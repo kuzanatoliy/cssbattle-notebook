@@ -1910,6 +1910,12 @@ module.exports = [
         solution: require("./271-christmas-stocking"),
         date: "2026-12-31",
       },
+      {
+        id: 272,
+        name: "Snow Globe",
+        solution: require("./272-snow-globe"),
+        date: "2026-12-31",
+      },
     ],
   },
 ];
