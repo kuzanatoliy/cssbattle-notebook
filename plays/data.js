@@ -1904,6 +1904,12 @@ module.exports = [
         solution: require("./270-snowflake"),
         date: "2026-12-31",
       },
+      {
+        id: 271,
+        name: "Christmas Stocking",
+        solution: require("./271-christmas-stocking"),
+        date: "2026-12-31",
+      },
     ],
   },
 ];
