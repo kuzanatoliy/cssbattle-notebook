@@ -1893,4 +1893,17 @@ module.exports = [
       },
     ],
   },
+  {
+    id: 41,
+    name: "Wrap",
+    date: "2026-12-31",
+    plays: [
+      {
+        id: 270,
+        name: "Snowflake",
+        solution: require("./270-snowflake"),
+        date: "2026-12-31",
+      },
+    ],
+  },
 ];
