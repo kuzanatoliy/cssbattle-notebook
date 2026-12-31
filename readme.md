@@ -81,3 +81,5 @@ The project contains targets of the [css battles](https://cssbattle.dev);
 [Battle 39: Inset](https://kuzanatoliy.github.io/cssbattle-notebook/39_inset/)
 
 [Battle 40: Padding](https://kuzanatoliy.github.io/cssbattle-notebook/40_padding/)
+
+[Battle 41: Wrap](https://kuzanatoliy.github.io/cssbattle-notebook/41_wrap/)

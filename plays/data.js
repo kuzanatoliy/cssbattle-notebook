@@ -1893,4 +1893,29 @@ module.exports = [
       },
     ],
   },
+  {
+    id: 41,
+    name: "Wrap",
+    date: "2026-12-31",
+    plays: [
+      {
+        id: 270,
+        name: "Snowflake",
+        solution: require("./270-snowflake"),
+        date: "2026-12-31",
+      },
+      {
+        id: 271,
+        name: "Christmas Stocking",
+        solution: require("./271-christmas-stocking"),
+        date: "2026-12-31",
+      },
+      {
+        id: 272,
+        name: "Snow Globe",
+        solution: require("./272-snow-globe"),
+        date: "2026-12-31",
+      },
+    ],
+  },
 ];
